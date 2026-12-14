@@ -29,6 +29,11 @@ it. Starting an MSc on energy-efficient LLMs; goal after that is a PhD.
 - Praise specific good things; be honest about gaps.
 - Connect to his thesis area when natural: memory, dtype (fp32/fp16/bf16), speed, energy.
 
+## Repo purpose
+
+This repo (`profilelm`) holds both the lessons (`chapters/`) and the final ProfileLM project
+(`src/profilelm/`, started at Stage 8). Lessons first; project code comes later.
+
 ## Course map
 
 Course book (theory, diagrams): https://claude.ai/artifact/VTMhps11BZHkE3aVKzfzSf

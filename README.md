@@ -1,8 +1,11 @@
-# pytorch-journey
+# ProfileLM
 
-My path from zero to a fine-tuned personal LLM in PyTorch. Twelve stages, from tensors to a mini-GPT
-written by hand, then LoRA fine-tuning of a small open model. It ends in **ProfileLM**: a tool
-anyone can fine-tune on their own CV and profile to help with job and university search.
+A small LLM that anyone can fine-tune on their own CV and profile to help with job and
+university search, built by learning PyTorch from scratch in this same repo.
+
+This repo holds the whole path. `chapters/` has twelve stages of PyTorch lessons, from tensors to a
+mini-GPT written by hand, then LoRA fine-tuning of a small open model. `src/profilelm/` will hold
+the ProfileLM project itself.
 
 Course book (theory and diagrams): https://claude.ai/artifact/VTMhps11BZHkE3aVKzfzSf
 Progress: [progress/PROGRESS.md](progress/PROGRESS.md) · test status: [progress/STATUS.md](progress/STATUS.md)
@@ -10,8 +13,8 @@ Progress: [progress/PROGRESS.md](progress/PROGRESS.md) · test status: [progress
 ## Setup (each Mac, once)
 
 ```bash
-git clone https://github.com/milon19/pytorch-journey.git
-cd pytorch-journey
+git clone https://github.com/milon19/profilelm.git
+cd profilelm
 uv sync                                          # creates .venv from uv.lock
 uv run python -c "from journey import get_device; print(get_device())"   # should print: mps
 uv run progress                                  # course status
@@ -58,6 +61,7 @@ chapters/
     notes.md             your answers to "why" questions
   _template/             copied by /lesson for new chapters
 src/journey/             shared helpers: get_device(), sync(), progress tracker
+src/profilelm/           the ProfileLM project (built from Stage 8 onward)
 progress/                PROGRESS.md (your log) + STATUS.md (auto)
 .claude/commands/        the tutor slash commands
 CLAUDE.md                tutor rules for Claude Code

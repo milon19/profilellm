@@ -1,7 +1,7 @@
 [project]
-name = "pytorch-journey"
+name = "profilelm"
 version = "0.1.0"
-description = "Learning PyTorch from tensors to a fine-tuned personal LLM (ProfileLM)."
+description = "ProfileLM: a small LLM anyone can fine-tune on their CV/profile, built while learning PyTorch from scratch."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

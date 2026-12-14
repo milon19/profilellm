@@ -13,8 +13,8 @@ Progress: [progress/PROGRESS.md](progress/PROGRESS.md) · test status: [progress
 ## Setup (each Mac, once)
 
 ```bash
-git clone https://github.com/milon19/profilelm.git
-cd profilelm
+git clone https://github.com/milon19/profilellm.git
+cd profilellm
 uv sync                                          # creates .venv from uv.lock
 uv run python -c "from journey import get_device; print(get_device())"   # should print: mps
 uv run progress                                  # course status
